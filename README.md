@@ -27,3 +27,7 @@
 <p align="left">👩‍💻 Front-end Developer<br>🌟 Turning ideas into real, interactive projects<br>🎨 Creating beautiful & functional user interfaces<br>🚀 Always learning, coding, and exploring new technologies<br>💖 Passionate about building real applications and enjoying every line of code</p>
 
 ###
+
+<p align="left">✉️ hasti.kaviyan21poor@gmail .com</p>
+
+###
